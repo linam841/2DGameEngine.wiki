@@ -2,7 +2,9 @@
 
 The goal of the game is to get into the house to obtain the speed boots.
 
-### Short Description![image.png](uploads/cf2f433baacde16493460d571677092b/image.png)
+### Short Description
+![image](https://github.com/user-attachments/assets/653b0f9d-73a4-4a42-af55-248d030ca807)
+
 
 This project is a demonstration of a 2D isometric game engine, which can be used to create older RPGs like Secret of Mana. In this project, collision detection mechanics are implemented, allowing players to pick up items on the map. It also features the ability to load maps from text files, save progress, interact with objects, and a crafting system.
 
